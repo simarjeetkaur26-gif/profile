@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Simarjeet Kaur</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">SIMARJEET KAUR</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header about-page">
+      <h1>About Me</h1>
+      <div class="about-page-layout">
+        <img class="profile-photo" src="https://media.licdn.com/dms/image/v2/D5603AQGc3yAW5rec0A/profile-displayphoto-scale_400_400/B56Z_6KO95HcAg-/0/1786608418483?e=1788393600&v=beta&t=7cVP6_XTUxcxmAvSw03AY_CUb8l8GPSZyl2YHWJLqEA" alt="Simarjeet Kaur" />
+        <div class="about-page-copy">
+          <p>I am a motivated front-end developer and designer who enjoys building clear, user-friendly digital experiences. I love combining design thinking with practical coding to create websites that are both functional and visually appealing.</p>
+          <p>My work is focused on HTML, CSS, JavaScript, and responsive web design. I enjoy turning ideas into polished interfaces that are easy to use and easy to understand.</p>
+          <p>Whether it is a landing page, a portfolio site, or a student-friendly web experience, I aim to create solutions that are practical, modern, and accessible.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SIMARJEET KAUR. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const body = document.body;
+    const toggle = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+
+    if (savedTheme === 'dark') {
+      body.setAttribute('data-theme', 'dark');
+      toggle.textContent = '☀️';
+    }
+
+    toggle.addEventListener('click', () => {
+      const isDark = body.getAttribute('data-theme') === 'dark';
+      body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      toggle.textContent = isDark ? '🌙' : '☀️';
+    });
+  </script>
+
+</body>
+</html>

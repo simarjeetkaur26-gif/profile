@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simarjeet kaur | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">SIMARJEET KAUR</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="about-content">
+        <img class="profile-photo" src="https://media.licdn.com/dms/image/v2/D5603AQGc3yAW5rec0A/profile-displayphoto-scale_400_400/B56Z_6KO95HcAg-/0/1786608418483?e=1788393600&v=beta&t=7cVP6_XTUxcxmAvSw03AY_CUb8l8GPSZyl2YHWJLqEA" alt="Simarjeet Kaur" />
+        <div class="about-copy">
+          <p class="eyebrow">Web Developer & Designer</p>
+          <h1>Hi, I'm SIMARJEET KAUR</h1>
+          <p>I am a motivated web developer and designer who enjoys creating clean, responsive, and user-friendly websites. I focus on turning ideas into practical digital experiences using HTML, CSS, and JavaScript.</p>
+          <div class="cta-row">
+            <a class="primary-btn" href="#projects">View Projects</a>
+            <a class="secondary-btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <img class="project-media" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="School website project preview">
+          <div class="project-card-body">
+            <h3>School Website</h3>
+            <p>Built a complete educational website with multiple sections, responsive layout, and a modern structure for student and parent information.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img class="project-media" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Travel booking landing page preview">
+          <div class="project-card-body">
+            <h3>Travel Booking Landing Page</h3>
+            <p>Designed a responsive landing page with travel highlights, destination sections, and promotional booking content for a tourism brand.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img class="project-media" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Portfolio design preview">
+          <div class="project-card-body">
+            <h3>Portfolio Website</h3>
+            <p>Created a personal portfolio to present skills, experience, and project work in a polished and professional layout.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>UI Design</li>
+      </ul>
+    </section>
+
+    <section class="cta-panel">
+      <h2>Let’s build something great together</h2>
+      <p>I’m open to new opportunities, collaborations, and creative web projects.</p>
+      <div class="cta-row">
+        <a class="primary-btn" href="https://www.linkedin.com/in/simarjeet-kaur-kaur-5a6b67427" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="secondary-btn" href="mailto:simarjeetkaur26@navgurukul.org">Email Me</a>
+        <a class="primary-btn cv-button" href="cv.html">Open CV</a>
+        <a class="secondary-btn" href="Simarjeet_Kaur_CV.pdf" download>Download CV</a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-panel">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <a class="contact-link-item" href="https://www.linkedin.com/in/simarjeet-kaur-kaur-5a6b67427" target="_blank" rel="noreferrer">
+          <span class="contact-icon">💼</span>
+          <span>
+            <strong>LinkedIn</strong>
+            <small>Profile</small>
+          </span>
+        </a>
+        <a class="contact-link-item" href="mailto:simarjeetkaur26@navgurukul.org">
+          <span class="contact-icon">✉️</span>
+          <span>
+            <strong>Email</strong>
+            <small>simarjeetkaur26@navgurukul.org</small>
+          </span>
+        </a>
+        <a class="contact-link-item" href="Simarjeet_Kaur_CV.txt" download>
+          <span class="contact-icon">📄</span>
+          <span>
+            <strong>CV</strong>
+            <small>Download profile</small>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SIMARJEET KAUR. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const body = document.body;
+    const toggle = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+
+    if (savedTheme === 'dark') {
+      body.setAttribute('data-theme', 'dark');
+      toggle.textContent = '☀️';
+    }
+
+    toggle.addEventListener('click', () => {
+      const isDark = body.getAttribute('data-theme') === 'dark';
+      body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      toggle.textContent = isDark ? '🌙' : '☀️';
+    });
+  </script>
+
+</body>
+</html>

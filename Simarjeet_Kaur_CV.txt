@@ -1,0 +1,46 @@
+SIMARJEET KAUR
+Front-End Web Developer & Designer
+
+Email: simarjeetkaur26@navgurukul.org
+LinkedIn: https://www.linkedin.com/in/simarjeet-kaur-kaur-5a6b67427/
+Portfolio: https://yourportfolio.com
+
+PROFESSIONAL SUMMARY
+Motivated and creative Front-End Web Developer with a strong interest in building clean, responsive, and user-friendly websites. Skilled in HTML, CSS, JavaScript, and responsive web design, with a focus on creating visually appealing and functional digital experiences for users.
+
+CORE SKILLS
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- UI/UX Design
+- Website Layout Design
+- User-Friendly Interfaces
+- Front-End Development
+- Problem Solving
+- Team Collaboration
+
+PROJECTS
+1. School Website
+   - Designed and developed a complete school website with organized sections for information, navigation, and responsiveness.
+   - Focused on creating a modern, student-friendly layout with a clear structure.
+
+2. Travel Booking Landing Page
+   - Built a responsive landing page for a travel brand with promotional and booking-focused sections.
+   - Designed a visually engaging layout with strong call-to-action elements.
+
+3. Portfolio Website
+   - Created a professional portfolio website to showcase personal projects, skills, and contact information.
+   - Emphasized modern design, layout consistency, and smooth user experience.
+
+EDUCATION
+NavGurukul, Front-End Development Training
+- Practical learning in web design and front-end development
+
+ADDITIONAL INFORMATION
+- Passionate about creating modern and accessible websites
+- Interested in opportunities in web design and front-end development
+- Open to collaborations, internships, and creative digital projects
+
+REFERENCES
+Available upon request

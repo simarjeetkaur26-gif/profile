@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Simarjeet Kaur</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">SIMARJEET KAUR</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Work</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Gallery</h1>
+      <p>A visual look at the design direction, interface ideas, and project themes behind my work.</p>
+    </section>
+
+    <section class="projects-page-grid">
+      <article class="project-card large-card project-visual">
+        <img class="project-media" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Learning space and student project preview">
+        <div class="project-image-overlay">
+          <span class="project-badge">Education</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Learning Platform</h3>
+          <p>Clean, welcoming layout with sections for courses, announcements, and student support.</p>
+          <span class="tag">UI • Education</span>
+        </div>
+      </article>
+
+      <article class="project-card large-card project-visual">
+        <img class="project-media" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Travel and destination photography">
+        <div class="project-image-overlay">
+          <span class="project-badge">Travel</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Destination Campaign</h3>
+          <p>Bright travel visuals and conversion-focused sections built to guide visitors toward action.</p>
+          <span class="tag">Campaign • Booking</span>
+        </div>
+      </article>
+
+      <article class="project-card large-card project-visual">
+        <img class="project-media" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Portfolio and brand interface preview">
+        <div class="project-image-overlay">
+          <span class="project-badge">Brand</span>
+        </div>
+        <div class="project-card-body">
+          <h3>Portfolio Identity</h3>
+          <p>Professional, modern presentation for personal branding and project storytelling.</p>
+          <span class="tag">Branding • Portfolio</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SIMARJEET KAUR. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const body = document.body;
+    const toggle = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+
+    if (savedTheme === 'dark') {
+      body.setAttribute('data-theme', 'dark');
+      toggle.textContent = '☀️';
+    }
+
+    toggle.addEventListener('click', () => {
+      const isDark = body.getAttribute('data-theme') === 'dark';
+      body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      toggle.textContent = isDark ? '🌙' : '☀️';
+    });
+  </script>
+
+</body>
+</html>

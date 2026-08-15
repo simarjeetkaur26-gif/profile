@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Simarjeet Kaur logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <path d="M18 46V18h11.8c8.2 0 14.4 4.9 14.4 13.5S38 45 29.8 45H18zm10-7.3h1.3c5 0 8-2.8 8-7.6 0-4.8-3-7.6-8-7.6h-1.3v15.2z" fill="#ffffff"/>
+  <circle cx="49" cy="18" r="7" fill="url(#shine)" opacity="0.9"/>
+</svg>
